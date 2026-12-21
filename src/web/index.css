@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@page {
+  size: A6;
+  margin: 8mm;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #fff;
+  }
+}
+
+button {
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+
+:where(a, button, input, select, textarea, summary, [role="tab"]):focus-visible {
+  outline: 3px solid #1c1917;
+  outline-offset: 2px;
+  box-shadow: 0 0 0 5px #fff;
+}

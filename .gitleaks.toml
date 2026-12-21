@@ -1,0 +1,4 @@
+title = "setia: gitleaks"
+
+[extend]
+useDefault = true

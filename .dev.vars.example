@@ -1,0 +1,3 @@
+ADMIN_TOKEN=ganti-dengan-token-acak-lokal
+PIN_PEPPER=ganti-dengan-pepper-acak-lokal
+PUBLIC_ORIGIN=http://localhost:8787

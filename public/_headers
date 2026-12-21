@@ -1,0 +1,7 @@
+# Header keamanan untuk aset statis (SPA). Isi WAJIB sama dengan SECURITY_HEADERS di src/worker/index.ts (dijaga test/hardening.test.ts).
+# Workers Static Assets membaca berkas ini dari folder aset (public/ disalin Vite ke dist/).
+/*
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Content-Security-Policy: frame-ancestors 'none'

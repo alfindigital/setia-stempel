@@ -1,0 +1,13 @@
+.goal/
+node_modules/
+.wrangler/
+.dev.vars
+.env*
+dist/
+test-results/
+playwright-report/
+*.db
+*.sqlite
+*.sqlite3
+*.session
+.env

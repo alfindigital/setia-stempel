@@ -1,0 +1,10 @@
+{
+  "nama": "Kopi Senja",
+  "slug": "kopi-senja",
+  "jenis_usaha": "kopi",
+  "hadiah": "kopi gratis",
+  "target_stempel": 10,
+  "jeda_menit": 60,
+  "wa_usaha": "0812 0000 0000",
+  "pemilik": { "nama": "Nama Pemilik" }
+}
